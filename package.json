@@ -1,0 +1,30 @@
+{
+  "name": "node-web-starter",
+  "version": "1.0.0",
+  "description": "Minimal Express app, testable and linted; ready for CI/CD later.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon --watch src src/index.js",
+    "test": "jest --runInBand",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "check:format": "prettier --check ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pino": "^9.3.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.11.1",
+    "eslint-config-prettier": "^9.1.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.7",
+    "prettier": "^3.3.3",
+    "supertest": "^7.1.1"
+  }
+}
